@@ -9,7 +9,7 @@ I evaluate LLMs and agents that work with time series and geospatial data: does 
 Background: 9 years operating submarines (2,000+ hours submerged), where reliability is not optional. MSc in Systems and Computer Engineering (line of research in AI). I manage projects for geospatial, logistics and BI data systems.
 
 ## Now building
-- [network-qos-open](https://github.com/ianagra/network-qos-open): change-point and survival analysis of Brazilian broadband QoS with open M-Lab data, plus audited LLM narratives.
+- [netqos-eval](https://github.com/ianagra/netqos-eval): change-point and survival analysis of Brazilian broadband QoS with open M-Lab data, plus audited LLM narratives.
 
 ## Focus
 LLM & agent evals - numeric faithfulness - time series - PostGIS - Python
