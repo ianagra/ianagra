@@ -11,6 +11,10 @@ Background: 9 years operating submarines (2,000+ hours submerged), where reliabi
 ## Now building
 - [netqos-eval](https://github.com/ianagra/netqos-eval): change-point and survival analysis of Brazilian broadband QoS with open M-Lab data, plus audited LLM narratives.
 
+## Research code (archived, cited)
+- [masters_project](https://github.com/ianagra/masters_project): MSc thesis.
+- [ndt-analysis](https://github.com/ianagra/ndt-analysis): WPerformance-2025 paper.
+
 ## Focus
 LLM & agent evals - numeric faithfulness - time series - PostGIS - Python
 
